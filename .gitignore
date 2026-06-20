@@ -1,0 +1,9 @@
+# Python caches
+__pycache__/
+*.pyc
+# Auto-downloaded FloorSet datasets (re-downloaded on run)
+LiteTensorDataTest/
+LiteTensorData/
+# Per-case evaluation outputs
+iccad2026contest/result_*.json
+*.log
